@@ -1,0 +1,48 @@
+{
+  "id": "./",
+  "name": "NexoMT",
+  "short_name": "NexoMT",
+  "description": "NexoMT, proyecto de apoyo académico con biblioteca de lecturas y recursos matemáticos para la comunidad del Instituto Nacional de San Miguel Tepezontes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#FCFAF7",
+  "theme_color": "#FCFAF7",
+  "lang": "es-SV",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/nexomt-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/nexomt-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/nexomt-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/nexomt-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

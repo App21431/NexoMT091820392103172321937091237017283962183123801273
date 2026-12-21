@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="title desc">
+  <title id="title">La coleccion del lic. Jc</title>
+  <desc id="desc">Ilustración editorial de una colección de matemáticas con formas geométricas y una gráfica; no representa la portada de un PDF específico.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#eee8de"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#123d59"/>
+      <stop offset="1" stop-color="#102b43"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#0f3d8c" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#paper)"/>
+  <rect x="28" y="28" width="544" height="744" rx="8" fill="url(#grid)" stroke="#d9d0c3" stroke-width="2"/>
+  <path d="M28 36a8 8 0 0 1 8-8h528a8 8 0 0 1 8 8v365H28z" fill="url(#ink)"/>
+  <circle cx="465" cy="180" r="112" fill="none" stroke="#f2b705" stroke-opacity=".8" stroke-width="3"/>
+  <circle cx="465" cy="180" r="72" fill="none" stroke="#fffdf9" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M353 180h224M465 68v224M386 259l158-158" fill="none" stroke="#fffdf9" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M377 238c24-38 47-64 71-72 20-7 28 17 43 11 16-7 19-42 44-53" fill="none" stroke="#f2b705" stroke-width="5" stroke-linecap="round"/>
+  <path d="M82 294l76-132 76 132z" fill="none" stroke="#fffdf9" stroke-opacity=".84" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="158" cy="249" r="44" fill="none" stroke="#f2b705" stroke-width="3"/>
+  <text x="72" y="89" fill="#f2b705" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">MATEMÁTICA · RECURSOS DE ESTUDIO</text>
+  <text x="72" y="145" fill="#fffdf9" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="400">La colección</text>
+  <text x="72" y="191" fill="#fffdf9" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="400">del Lic. JC</text>
+  <text x="72" y="363" fill="#f2b705" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic">Pensar, demostrar, descubrir.</text>
+  <text x="70" y="459" fill="#0f3d8c" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2.5">92 PDFS · 16 CARPETAS</text>
+  <path d="M72 491h456" stroke="#c9bdad" stroke-width="2"/>
+  <text x="72" y="548" fill="#1a1919" font-family="Georgia, 'Times New Roman', serif" font-size="28">Precálculo</text>
+  <text x="72" y="589" fill="#827c73" font-family="Arial, Helvetica, sans-serif" font-size="17">Cálculo · Álgebra · Geometría</text>
+  <text x="72" y="620" fill="#827c73" font-family="Arial, Helvetica, sans-serif" font-size="17">Estadística · Historia y más</text>
+  <g fill="#0f3d8c" font-family="Georgia, 'Times New Roman', serif" font-style="italic" opacity=".74">
+    <text x="420" y="545" font-size="36">∑</text>
+    <text x="485" y="599" font-size="31">π</text>
+    <text x="424" y="650" font-size="28">√x</text>
+  </g>
+  <path d="M72 700h456" stroke="#0f3d8c" stroke-opacity=".25" stroke-width="2"/>
+  <text x="72" y="735" fill="#4c4743" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">COLECCIÓN COMPARTIDA · NEXOMT</text>
+</svg>
